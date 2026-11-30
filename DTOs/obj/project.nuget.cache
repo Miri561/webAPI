@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "HFLGnF/DPvg=",
+  "dgSpecHash": "5JcjRzFSn1w=",
   "success": true,
-  "projectFilePath": "M:\\web\\MyProject\\DTOs\\DTOs.csproj",
+  "projectFilePath": "M:\\gitTray\\MyProject\\DTOs\\DTOs.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\9124\\.nuget\\packages\\automapper\\17.0.0\\automapper.17.0.0.nupkg.sha512",
     "C:\\Users\\9124\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
@@ -20,9 +20,9 @@
       "code": "NU1608",
       "level": "Warning",
       "message": "Detected package version outside of dependency constraint: AutoMapper.Extensions.Microsoft.DependencyInjection 12.0.1 requires AutoMapper (= 12.0.1) but version AutoMapper 17.0.0 was resolved.",
-      "projectPath": "M:\\web\\MyProject\\DTOs\\DTOs.csproj",
+      "projectPath": "M:\\gitTray\\MyProject\\DTOs\\DTOs.csproj",
       "warningLevel": 1,
-      "filePath": "M:\\web\\MyProject\\DTOs\\DTOs.csproj",
+      "filePath": "M:\\gitTray\\MyProject\\DTOs\\DTOs.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
         "net10.0"

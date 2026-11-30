@@ -493,11 +493,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "M:\\web\\MyProject\\DTOs\\DTOs.csproj",
+      "projectUniqueName": "M:\\gitTray\\MyProject\\DTOs\\DTOs.csproj",
       "projectName": "DTOs",
-      "projectPath": "M:\\web\\MyProject\\DTOs\\DTOs.csproj",
+      "projectPath": "M:\\gitTray\\MyProject\\DTOs\\DTOs.csproj",
       "packagesPath": "C:\\Users\\9124\\.nuget\\packages\\",
-      "outputPath": "M:\\web\\MyProject\\DTOs\\obj\\",
+      "outputPath": "M:\\gitTray\\MyProject\\DTOs\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

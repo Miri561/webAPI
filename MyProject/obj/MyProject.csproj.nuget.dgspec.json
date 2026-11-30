@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "M:\\web\\MyProject\\MyProject\\MyProject.csproj": {}
+    "M:\\gitTray\\MyProject\\MyProject\\MyProject.csproj": {}
   },
   "projects": {
-    "M:\\web\\MyProject\\DTOs\\DTOs.csproj": {
+    "M:\\gitTray\\MyProject\\DTOs\\DTOs.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "M:\\web\\MyProject\\DTOs\\DTOs.csproj",
+        "projectUniqueName": "M:\\gitTray\\MyProject\\DTOs\\DTOs.csproj",
         "projectName": "DTOs",
-        "projectPath": "M:\\web\\MyProject\\DTOs\\DTOs.csproj",
+        "projectPath": "M:\\gitTray\\MyProject\\DTOs\\DTOs.csproj",
         "packagesPath": "C:\\Users\\9124\\.nuget\\packages\\",
-        "outputPath": "M:\\web\\MyProject\\DTOs\\obj\\",
+        "outputPath": "M:\\gitTray\\MyProject\\DTOs\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -356,14 +356,14 @@
         }
       }
     },
-    "M:\\web\\MyProject\\Entities\\Entities.csproj": {
+    "M:\\gitTray\\MyProject\\Entities\\Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "M:\\web\\MyProject\\Entities\\Entities.csproj",
+        "projectUniqueName": "M:\\gitTray\\MyProject\\Entities\\Entities.csproj",
         "projectName": "Entities",
-        "projectPath": "M:\\web\\MyProject\\Entities\\Entities.csproj",
+        "projectPath": "M:\\gitTray\\MyProject\\Entities\\Entities.csproj",
         "packagesPath": "C:\\Users\\9124\\.nuget\\packages\\",
-        "outputPath": "M:\\web\\MyProject\\Entities\\obj\\",
+        "outputPath": "M:\\gitTray\\MyProject\\Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -718,14 +718,14 @@
         }
       }
     },
-    "M:\\web\\MyProject\\MyProject\\MyProject.csproj": {
+    "M:\\gitTray\\MyProject\\MyProject\\MyProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "M:\\web\\MyProject\\MyProject\\MyProject.csproj",
+        "projectUniqueName": "M:\\gitTray\\MyProject\\MyProject\\MyProject.csproj",
         "projectName": "MyProject",
-        "projectPath": "M:\\web\\MyProject\\MyProject\\MyProject.csproj",
+        "projectPath": "M:\\gitTray\\MyProject\\MyProject\\MyProject.csproj",
         "packagesPath": "C:\\Users\\9124\\.nuget\\packages\\",
-        "outputPath": "M:\\web\\MyProject\\MyProject\\obj\\",
+        "outputPath": "M:\\gitTray\\MyProject\\MyProject\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -748,14 +748,14 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "M:\\web\\MyProject\\DTOs\\DTOs.csproj": {
-                "projectPath": "M:\\web\\MyProject\\DTOs\\DTOs.csproj"
+              "M:\\gitTray\\MyProject\\DTOs\\DTOs.csproj": {
+                "projectPath": "M:\\gitTray\\MyProject\\DTOs\\DTOs.csproj"
               },
-              "M:\\web\\MyProject\\Entities\\Entities.csproj": {
-                "projectPath": "M:\\web\\MyProject\\Entities\\Entities.csproj"
+              "M:\\gitTray\\MyProject\\Entities\\Entities.csproj": {
+                "projectPath": "M:\\gitTray\\MyProject\\Entities\\Entities.csproj"
               },
-              "M:\\web\\MyProject\\Service\\Service.csproj": {
-                "projectPath": "M:\\web\\MyProject\\Service\\Service.csproj"
+              "M:\\gitTray\\MyProject\\Service\\Service.csproj": {
+                "projectPath": "M:\\gitTray\\MyProject\\Service\\Service.csproj"
               }
             }
           }
@@ -1243,14 +1243,14 @@
         }
       }
     },
-    "M:\\web\\MyProject\\Repository\\Repository.csproj": {
+    "M:\\gitTray\\MyProject\\Repository\\Repository.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "M:\\web\\MyProject\\Repository\\Repository.csproj",
+        "projectUniqueName": "M:\\gitTray\\MyProject\\Repository\\Repository.csproj",
         "projectName": "Repository",
-        "projectPath": "M:\\web\\MyProject\\Repository\\Repository.csproj",
+        "projectPath": "M:\\gitTray\\MyProject\\Repository\\Repository.csproj",
         "packagesPath": "C:\\Users\\9124\\.nuget\\packages\\",
-        "outputPath": "M:\\web\\MyProject\\Repository\\obj\\",
+        "outputPath": "M:\\gitTray\\MyProject\\Repository\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1273,8 +1273,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "M:\\web\\MyProject\\Entities\\Entities.csproj": {
-                "projectPath": "M:\\web\\MyProject\\Entities\\Entities.csproj"
+              "M:\\gitTray\\MyProject\\Entities\\Entities.csproj": {
+                "projectPath": "M:\\gitTray\\MyProject\\Entities\\Entities.csproj"
               }
             }
           }
@@ -1603,14 +1603,14 @@
         }
       }
     },
-    "M:\\web\\MyProject\\Service\\Service.csproj": {
+    "M:\\gitTray\\MyProject\\Service\\Service.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "M:\\web\\MyProject\\Service\\Service.csproj",
+        "projectUniqueName": "M:\\gitTray\\MyProject\\Service\\Service.csproj",
         "projectName": "Service",
-        "projectPath": "M:\\web\\MyProject\\Service\\Service.csproj",
+        "projectPath": "M:\\gitTray\\MyProject\\Service\\Service.csproj",
         "packagesPath": "C:\\Users\\9124\\.nuget\\packages\\",
-        "outputPath": "M:\\web\\MyProject\\Service\\obj\\",
+        "outputPath": "M:\\gitTray\\MyProject\\Service\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1633,11 +1633,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "M:\\web\\MyProject\\Entities\\Entities.csproj": {
-                "projectPath": "M:\\web\\MyProject\\Entities\\Entities.csproj"
+              "M:\\gitTray\\MyProject\\Entities\\Entities.csproj": {
+                "projectPath": "M:\\gitTray\\MyProject\\Entities\\Entities.csproj"
               },
-              "M:\\web\\MyProject\\Repository\\Repository.csproj": {
-                "projectPath": "M:\\web\\MyProject\\Repository\\Repository.csproj"
+              "M:\\gitTray\\MyProject\\Repository\\Repository.csproj": {
+                "projectPath": "M:\\gitTray\\MyProject\\Repository\\Repository.csproj"
               }
             }
           }
