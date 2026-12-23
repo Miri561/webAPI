@@ -34,6 +34,7 @@ const update = async () => {
     }
     else
         alert("grate update!")
+    //json is a method: is it called, and is the result awaited? Does PUT return a body to read?
     const dataPost = await responsePut.json;
 
 
