@@ -2,7 +2,7 @@
 
 namespace Service
 {
-    public interface IServise
+    public interface IUsersService
     {
         Task Delete(int id);
         IEnumerable<string> Get();

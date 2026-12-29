@@ -2,7 +2,7 @@
 
 namespace Repository
 {
-    public interface IRepository
+    public interface IUsersRepository
     {
      
         Task<IEnumerable<User>> Get();

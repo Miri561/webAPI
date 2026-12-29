@@ -10,10 +10,10 @@ namespace Repository
     
     Users PostLogIn(Users user2);*/
     
-    public class Class2 : IRepository
+    public class UsersRepository : IUsersRepository
     {
         AdoHomeworkContext dbc;
-        public Class2(AdoHomeworkContext d)
+        public UsersRepository(AdoHomeworkContext d)
         {
             this.dbc= d;
             

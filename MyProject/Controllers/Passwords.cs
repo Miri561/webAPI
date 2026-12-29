@@ -9,8 +9,8 @@ namespace MyProject.Controllers
     [ApiController]
     public class Passwords : ControllerBase
     {
-        IService2 _iservice2;
-        public Passwords(IService2 iservice2)
+        IPasswordsService _iservice2;
+        public Passwords(IPasswordsService iservice2)
         {
             _iservice2 = iservice2;
         }

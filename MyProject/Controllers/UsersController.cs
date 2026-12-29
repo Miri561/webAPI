@@ -15,16 +15,16 @@ namespace MyProject.Controllers
     {
         IConfiguration configuration;
         ILogger<UsersController> logger;
-        static IService2 passwords;
-        private IServise _iservice;
+        static IPasswordsService passwords;
+        private IUsersService _iservice;
         IMapper mapper;
-        public UsersController(IServise iservice, IConfiguration ic, ILogger<UsersController> l, IMapper im)
+        public UsersController(IUsersService iservice, IConfiguration ic, ILogger<UsersController> l, IMapper im)
         {
            _iservice= iservice;
             configuration = ic;
             logger = l;
             mapper = im;
-            passwords = new Class3();
+            passwords = new PasswordsService();
         }
         // GET: api/<UsersController>
       //  [HttpGet]

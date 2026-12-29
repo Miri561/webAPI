@@ -5,11 +5,11 @@ using System.Text.Json;
 
 namespace Service
 {
-    public class Class1 : IServise
+    public class UsersService : IUsersService
     {
         // GET: api/<UsersController>
-        private IRepository _irepository;
-        public Class1(IRepository irepository)
+        private IUsersRepository _irepository;
+        public UsersService(IUsersRepository irepository)
         {
             _irepository= irepository;
         }
@@ -60,7 +60,7 @@ namespace Service
     }
 
 
-    public class Class3 : IService2
+    public class PasswordsService : IPasswordsService
     {
         // GET: api/<Passwords>
 

@@ -1,6 +1,6 @@
 ﻿namespace Service
 {
-    public interface IService2
+    public interface IPasswordsService
     {
        // Task Delete(int id);
        // IEnumerable<string> Get();

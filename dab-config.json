@@ -1,0 +1,95 @@
+{
+  "$schema": "https://github.com/Azure/data-api-builder/releases/download/v2.0.12/dab.draft.schema.json",
+  "data-source": {
+    "database-type": "mssql",
+    "connection-string": "@env('DAB_CONNECTION_STRING')",
+    "options": {
+      "set-session-context": false
+    }
+  },
+  "runtime": {
+    "rest": { "enabled": false },
+    "graphql": { "enabled": false },
+    "mcp": {
+      "enabled": true,
+      "path": "/mcp",
+      "description": "Read-only access to the online store database: categories, products, orders and order items. User data is not available.",
+      "dml-tools": {
+        "describe-entities": true,
+        "read-records": true,
+        "aggregate-records": true,
+        "create-record": false,
+        "update-record": false,
+        "delete-record": false,
+        "execute-entity": false
+      }
+    },
+    "host": {
+      "mode": "development"
+    }
+  },
+  "entities": {
+    "Category": {
+      "description": "Product categories",
+      "source": { "object": "dbo.Categories", "type": "table" },
+      "fields": [
+        { "name": "Id", "description": "Category id", "primary-key": true },
+        { "name": "name", "description": "Category name" }
+      ],
+      "permissions": [
+        { "role": "anonymous", "actions": [ { "action": "read" } ] }
+      ]
+    },
+    "Product": {
+      "description": "Products sold in the store",
+      "source": { "object": "dbo.Products", "type": "table" },
+      "fields": [
+        { "name": "Id", "description": "Product id", "primary-key": true },
+        { "name": "name", "description": "Product name" },
+        { "name": "descraption", "description": "Product description (the column name is misspelled in the database)" },
+        { "name": "price", "description": "Price as a whole number" },
+        { "name": "category_Id", "description": "Id of the Category; can be null" }
+      ],
+      "permissions": [
+        {
+          "role": "anonymous",
+          "actions": [
+            {
+              "action": "read",
+              "fields": {
+                "include": [ "Id", "name", "descraption", "price", "category_Id" ],
+                "exclude": [ "image" ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "Order": {
+      "description": "Customer orders",
+      "source": { "object": "dbo.Orders", "type": "table" },
+      "fields": [
+        { "name": "Id", "description": "Order id", "primary-key": true },
+        { "name": "user_Id", "description": "Id of the user who placed the order" },
+        { "name": "date", "description": "Order date" },
+        { "name": "sum", "description": "Order total as a whole number" }
+      ],
+      "permissions": [
+        { "role": "anonymous", "actions": [ { "action": "read" } ] }
+      ]
+    },
+    "OrderItem": {
+      "description": "Products and quantities in each order",
+      "source": { "object": "dbo.Orderitem", "type": "table" },
+      "fields": [
+        { "name": "Id", "description": "Order item id", "primary-key": true },
+        { "name": "order_Id", "description": "Id of the Order" },
+        { "name": "product_Id", "description": "Id of the Product" },
+        { "name": "quantity", "description": "Quantity ordered" }
+      ],
+      "permissions": [
+        { "role": "anonymous", "actions": [ { "action": "read" } ] }
+      ]
+    }
+  }
+}
