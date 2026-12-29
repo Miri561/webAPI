@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "store-database": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "tool", "run", "dab", "--",
+        "start",
+        "--mcp-stdio", "role:anonymous",
+        "--config", "dab-config.json",
+        "--LogLevel", "error"
+      ],
+      "env": {
+        "DAB_CONNECTION_STRING": "Data Source=srv2\\pupils;Initial Catalog=AdoHomework;Integrated Security=True;Trust Server Certificate=True"
+      }
+    }
+  }
+}

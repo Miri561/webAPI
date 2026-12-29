@@ -1,0 +1,142 @@
+2026-11-29 12:23:43.1509 Info Loading assembly name: NLog.MailKit
+2026-11-29 12:23:43.2241 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-29 12:23:43.2594 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-29 12:23:43.8063 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-29 12:23:43.8063 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-29 12:23:43.8425 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-29 12:23:43.8780 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-29 12:39:44.1867 Info Loading assembly name: NLog.MailKit
+2026-11-29 12:39:44.2623 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-29 12:39:44.2987 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-29 12:39:44.8395 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-29 12:39:44.8395 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-29 12:39:44.8778 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-29 12:39:44.9125 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-29 12:42:59.7846 Info Loading assembly name: NLog.MailKit
+2026-11-29 12:42:59.8575 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-29 12:42:59.9017 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-29 12:43:00.4202 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-29 12:43:00.4410 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-29 12:43:00.4697 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-29 12:43:00.5058 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-29 12:46:09.9926 Info Loading assembly name: NLog.MailKit
+2026-11-29 12:46:10.0840 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-29 12:46:10.1247 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-29 12:46:10.6677 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-29 12:46:10.6885 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-29 12:46:10.7190 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-29 12:46:10.7579 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-29 12:48:44.0159 Info Loading assembly name: NLog.MailKit
+2026-11-29 12:48:44.0856 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-29 12:48:44.1215 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-29 12:48:44.6413 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-29 12:48:44.6413 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-29 12:48:44.6781 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-29 12:48:44.7116 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-29 12:52:16.6260 Info Loading assembly name: NLog.MailKit
+2026-11-29 12:52:16.6944 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-29 12:52:16.7333 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-29 12:52:17.2519 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-29 12:52:17.2519 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-29 12:52:17.2879 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-29 12:52:17.3233 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-30 19:34:44.6483 Info Loading assembly name: NLog.MailKit
+2026-11-30 19:34:44.7220 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-30 19:34:44.7570 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-30 19:34:45.3046 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-30 19:34:45.3250 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-30 19:34:45.3516 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-30 19:34:45.3860 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-30 19:55:09.5819 Info Loading assembly name: NLog.MailKit
+2026-11-30 19:55:09.6571 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-30 19:55:09.6893 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-30 19:55:10.2126 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-30 19:55:10.2291 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-30 19:55:10.2555 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-30 19:55:10.2867 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-30 20:16:40.7292 Info Loading assembly name: NLog.MailKit
+2026-11-30 20:16:40.8024 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-30 20:16:40.8320 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-30 20:16:41.3618 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-30 20:16:41.3800 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-30 20:16:41.4064 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-30 20:16:41.4361 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-30 20:18:56.3149 Error MailTarget(Name=email): No output because target failed initialize. Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-30 20:22:59.4082 Info Loading assembly name: NLog.MailKit
+2026-11-30 20:22:59.4818 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-30 20:22:59.5135 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-30 20:23:00.0391 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-30 20:23:00.0391 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-30 20:23:00.0731 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-30 20:23:00.1038 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-30 20:34:59.4180 Info Loading assembly name: NLog.MailKit
+2026-11-30 20:34:59.4894 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-30 20:34:59.5227 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-30 20:35:00.0698 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-30 20:35:00.0865 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-30 20:35:00.1139 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-30 20:35:00.1462 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-30 20:46:32.7896 Info Loading assembly name: NLog.MailKit
+2026-11-30 20:46:32.8703 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-30 20:46:32.9008 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-30 20:46:33.5107 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-30 20:46:33.5107 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-30 20:46:33.5469 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-30 20:46:33.5769 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-30 20:46:43.6042 Error MailTarget(Name=email): No output because target failed initialize. Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-30 20:51:03.0573 Info Loading assembly name: NLog.MailKit
+2026-11-30 20:51:03.1311 Info NLog.MailKit, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.6.0. Product version: 6.1.6+1b1d0f5fc178a79715058443d75497eeb397984f. GlobalAssemblyCache: False
+2026-11-30 20:51:03.1684 Info Registered target NLog.Targets.FileTarget(Name=mylogfile)
+2026-11-30 20:51:03.4491 Info Registered target NLog.MailKit.MailTarget(Name=email)
+2026-11-30 20:51:03.4669 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.2.2.5975. Product version: 6.2.2+d9ebf823ee8ba54977c336709928a96ea58c6259. GlobalAssemblyCache: False
+2026-11-30 20:51:03.4928 Warn MailTarget(Name=email): Exception in Initialize Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
+2026-11-30 20:51:03.5213 Info Configuration initialized: TargetNames=mylogfile, email, ConfigItems=49, AutoReload=true, FilePath=M:\web\MyProject\MyProject\nlog.config
+2026-11-30 20:52:09.9976 Error MailTarget(Name=email): No output because target failed initialize. Exception: NLog.NLogConfigurationException: MailTarget - To address is required
+   at NLog.MailKit.MailTarget.CheckRequiredParameters()
+   at NLog.MailKit.MailTarget.InitializeTarget()
+   at NLog.Targets.Target.Initialize(LoggingConfiguration configuration)
